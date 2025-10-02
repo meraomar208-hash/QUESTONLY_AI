@@ -1,0 +1,7 @@
+Flask
+transformers
+sentence-transformers
+torch
+PyPDF2
+python-docx
+gunicorn
